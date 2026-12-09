@@ -2,7 +2,7 @@
 
 ### I'm currently a sophomore at University of Greenwich Vietnam - HCM campus
 
-- 🔭 I'm currently working on **Spring boot REST APIs projects**
+- 🔭 I'm currently working on **Nutrition Management Website using Spring MVC**
 
 - 🌱 I'm currently learning **Spring boot, Spring MVC, JPA, Hibernate**
 
